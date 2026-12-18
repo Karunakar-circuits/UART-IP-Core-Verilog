@@ -1,0 +1,33 @@
+UART IP CORE — EXAMPLE / EXPECTED SIMULATION OUTPUT
+
+IMPORTANT:
+This is an expected-output reference for the supplied testbench, not a captured
+Icarus Verilog run. The current execution environment did not have Icarus Verilog
+installed, so the RTL simulation has not been executed here.
+
+When you run the testbench with Icarus Verilog, the expected received bytes are:
+  RX byte = 0x55
+  RX byte = 0xa3
+  RX byte = 0x00
+  RX byte = 0xff
+  TEST PASSED: all UART loopback tests completed.
+
+Example test vectors:
+  TX input 0x55 -> expected RX 0x55
+  TX input 0xA3 -> expected RX 0xA3
+  TX input 0x00 -> expected RX 0x00
+  TX input 0xFF -> expected RX 0xFF
+
+Waveform files:
+  uart_waveform_example.vcd  - illustrative ideal 8N1 TX serial waveform
+  uart_waveform_example.png  - rendered timing reference
+
+To generate an actual simulator waveform on your computer, run from the project root:
+  mkdir -p results
+  iverilog -g2012 -o results/uart_sim rtl/uart_tx.v rtl/uart_rx.v rtl/uart_top.v testbench/uart_tb.v
+  vvp results/uart_sim
+  gtkwave results/uart_waveform.vcd
+
+After running, replace or supplement these example files with the actual VCD,
+console log, and GTKWave screenshot from your own simulation before claiming
+that the simulation passed.

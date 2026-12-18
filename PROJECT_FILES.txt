@@ -1,0 +1,10 @@
+UART IP Core project files
+- rtl/uart_tx.v
+- rtl/uart_rx.v
+- rtl/uart_top.v
+- testbench/uart_tb.v
+- docs/uart_block_diagram.png
+- README.md
+- .gitignore
+
+Compile and run instructions are in README.md.

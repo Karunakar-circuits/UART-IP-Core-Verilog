@@ -1,0 +1,55 @@
+$date
+  Example reference waveform (generated from UART 8N1 frame definition)
+$end
+$version
+  Illustrative waveform generator; not an Icarus Verilog simulation
+$end
+$timescale 1ns $end
+$scope module uart_example $end
+$var wire 1 ! tx_serial $end
+$upscope $end
+$enddefinitions $end
+$dumpvars
+1!
+$end
+#160
+0!
+#320
+1!
+#480
+0!
+#640
+1!
+#800
+0!
+#960
+1!
+#1120
+0!
+#1280
+1!
+#1440
+0!
+#1600
+1!
+#1920
+0!
+#2080
+1!
+#2400
+0!
+#2880
+1!
+#3040
+0!
+#3200
+1!
+#3680
+0!
+#5120
+1!
+#5440
+0!
+#5600
+1!
+#7200
